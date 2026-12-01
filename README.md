@@ -10,3 +10,8 @@ databricksapp01-qs : | Weather App | Databricks Apps, Flask |
 
 
 ## Databricks Flask Weather App
+...ci/cd in progress...
+
+![databricksapp01-qs000.png](./media/databricksapp01-qs000.png)
+
+![databricksapp01-qs000b.png](./media/databricksapp01-qs000b.png)
